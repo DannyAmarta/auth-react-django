@@ -1,0 +1,45 @@
+.WhitePaper{
+    /* background-color: aqua; */
+    width: 100vw;
+    height: 100vh;
+
+    background: linear-gradient( 90.5deg,  rgba(112,181,176,1) 1.9%, rgba(220,244,241,1) 87.7% );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.MyLogin{
+    width: 20%;
+    height: 50%;
+    background-color: white;
+    min-height: 300px;
+    min-width: 100px;
+    border: 1px;
+    padding: 20px;
+    box-shadow: 5px 10px #888888;
+}
+.MyRegis{
+    width: 25%;
+    height: 60%;
+    background-color: white;
+    min-height: 300px;
+    min-width: 100px;
+    border: 1px;
+    padding: 20px;
+    box-shadow: 5px 10px #888888;
+}
+.MyQuestion{
+    margin-top: 30px;
+    height: 10%;
+    display: flex;
+}
+.MyTitle{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title{
+    font-size: 30px;
+    color: #333;
+}
